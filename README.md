@@ -38,7 +38,6 @@ cases/            loaded when the situation is present
   companionship.md
   design-review.md
 evals/            scenarios for trigger recall and behavior change
-docs/             blog post draft, its outline, and research notes
 scripts/
   install.sh      copies core and cases into a project, points its AGENTS.md at them
   build-full.sh   concatenates everything into dist/full.md
