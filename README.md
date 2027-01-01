@@ -48,11 +48,11 @@ Rules marked (ext.) extend the text's logic to cases it does not name.
 ## Using it
 
 ```
-git clone https://github.com/piezox/nehemiah /tmp/nehemiah
+git clone --depth 1 https://github.com/piezox/nehemiah /tmp/nehemiah
 /tmp/nehemiah/scripts/install.sh path/to/your/project
 ```
 
-This copies `core/` and `cases/` into `<project>/nehemiah/`, adds a one-line pointer to the project's AGENTS.md, records the commit in `nehemiah/VERSION`, and prints your disclosure line. To pin a version, check it out before installing. To update, delete `nehemiah/` and run it again.
+This copies `core/` and `cases/` into `<project>/nehemiah/`, adds a one-line pointer to the project's AGENTS.md, records the commit in `nehemiah/VERSION`, and prints your disclosure line. To pin an older version, clone without `--depth 1` and check it out before installing. To update, delete `nehemiah/` and run it again.
 
 Measured on one model in Claude Code, 3 runs per scenario: the agent followed the pointer and read the core 90/90 times, and behaved the same as with the core pasted inline (#4, #13).
 
